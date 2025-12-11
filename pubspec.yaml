@@ -1,0 +1,43 @@
+name: catering_services
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- UI Icons ---
+  cupertino_icons: ^1.0.8
+
+  # --- State Management & Architecture ---
+  flutter_bloc: ^8.1.6    # BLoC Pattern
+  get_it: ^7.7.0          # Dependency Injection
+  dartz: ^0.10.1          # Functional Programming
+  equatable: ^2.0.5       # Value Equality
+
+  # --- Backend (Firebase) ---
+  firebase_core: ^3.6.0   # Core
+  cloud_firestore: ^5.4.0 # Database
+  firebase_auth: ^5.3.1   # Login/Authentication (NEW)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # --- Fonts Configuration ---
+  # Make sure your files are in lib/assets/fonts/
+  #fonts:
+  #  - family: Roboto
+   #   fonts:
+    #    - asset: assets/fonts/Roboto-Regular.ttf
+    #    - asset: assets/fonts/Roboto-Bold.ttf
+    #      weight: 700

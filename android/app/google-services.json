@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61659151368",
+    "project_id": "creative-services-133bf",
+    "storage_bucket": "creative-services-133bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61659151368:android:e68ed2faa879ccaf9025bd",
+        "android_client_info": {
+          "package_name": "com.example.catering_services"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVYfCTjleWKvNC7Dq6tS3Cc13jHfLUQXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
